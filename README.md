@@ -50,23 +50,6 @@ I'm looking for an opportunity to learn from an experienced team, contribute wit
 
 </details>
 
-## 📊 GitHub activity
-
-<p align="center">
-  <a href="https://github.com/oriolserra08-alt">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=oriolserra08-alt&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics">
-  </a>
-  <a href="https://github.com/oriolserra08-alt">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oriolserra08-alt&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/oriolserra08-alt">
-    <img src="https://streak-stats.demolab.com?user=oriolserra08-alt&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-  </a>
-</p>
-
 ## 🚀 What I'm working towards
 
 - Improving my programming skills with **Java** and **C++**
